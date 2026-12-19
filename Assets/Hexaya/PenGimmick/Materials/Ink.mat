@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Ink
+  m_Shader: {fileID: 4800000, guid: b71964162f1e11c43870d8b00e25616a, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _VERTEXLINEAR_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3400
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _A1: 0
+    - _A2: 0
+    - _A3: 0
+    - _A4: 0
+    - _A5: 0
+    - _A6: 0
+    - _A7: 0
+    - _A8: 0
+    - _Alpha: 1
+    - _B1: 0
+    - _B2: 0
+    - _B3: 0
+    - _B4: 0
+    - _B5: 0
+    - _B6: 0
+    - _B7: 0
+    - _B8: 0
+    - _Boost: 1
+    - _Checker: 0
+    - _ColorFloor: 0.4
+    - _Disc: 0
+    - _Hue: 0
+    - _K: 0
+    - _Sat: 0
+    - _StencilComp: 8
+    - _StencilPass: 2
+    - _StencilRef: 128
+    - _TagScale: 2048
+    - _UseProps: 0
+    - _Val: 1
+    - _VertexLinear: 1
+    - _ZWrite: 0
+    m_Colors:
+    - _CheckerScale: {r: 8, g: 6, b: 0, a: 0}
+  m_BuildTextureStacks: []

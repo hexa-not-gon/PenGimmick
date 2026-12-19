@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: Menu_Pen
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 0}
+  controls:
+  - name: "\u30DA\u30F3\u3092\u51FA\u3059"
+    icon: {fileID: 0}
+    type: 102
+    parameter:
+      name: Pen/Enable
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: "\u5168\u90E8\u6D88\u3059"
+    icon: {fileID: 0}
+    type: 101
+    parameter:
+      name: Pen/Clear
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: "\u8272"
+    icon: {fileID: 2800000, guid: b7c956dcbda55d54fa7b9d4131a1a0a7, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: 1aed3cdf4d537e24888997455f8da6e1, type: 2}
+    subParameters: []
+    labels: []
+  - name: "\u592A\u3055"
+    icon: {fileID: 0}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: 891afacd9e350984a8024dff118a1354, type: 2}
+    subParameters: []
+    labels: []

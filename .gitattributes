@@ -1,0 +1,3 @@
+# 改行コードを変えずにそのまま保存する（.bat・.ps1 は CRLF のまま必要、Unity のアセットは LF）
+* -text
+*.png binary
