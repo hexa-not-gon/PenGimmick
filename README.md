@@ -9,8 +9,7 @@
 
 ## ダウンロード
 
-- BOOTH: （公開後に URL を記入）
-- GitHub: [Releases](../../releases) の `PenGimmick_vX.X.X.zip`
+- BOOTH: https://hexashop.booth.pm/items/9443777
 
 使い方は [Assets/Hexaya/PenGimmick/README.md](Assets/Hexaya/PenGimmick/README.md) を見てください。
 
